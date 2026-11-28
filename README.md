@@ -1,13 +1,13 @@
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2D39F7&center=true&vCenter=true&multiline=true&random=false&width=650&height=95&lines=Sedjro+Salomon+Hotegni;PhD+Student+%7C+Data+Science+for+Engineering;Multicriteria+Machine+Learning+%7C+Computer+Vision" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2D39F7&center=true&vCenter=true&multiline=true&width=650&height=95&lines=Sedjro+Salomon+Hotegni;PhD+Student+%7C+Research+Scientist;Multi-objective+Machine+Learning+%7C+Computer+Vision" alt="Typing SVG" /></a>
 <br/>
     
-<a href="https://shsalomon.github.io/">
-    <img src="https://img.shields.io/badge/Website-shsalomon.github.io-red?style=flat-square">
+<a href="https://www.salomonhotegni.com/">
+    <img src="https://img.shields.io/badge/Website-salomonhotegni.com-red?style=flat-square">
 </a>
-<a href="https://shsalomon.bio.link/">
+<!-- <a href="https://shsalomon.bio.link/">
     <img src="https://img.shields.io/badge/Bio-shsalomon-red?style=flat-square">
-</a>  
+</a>   -->
 <a href="https://www.linkedin.com/in/sedjro-salomon-hotegni">
     <img src="https://img.shields.io/badge/-Linkedin-blue?style=flat-square&logo=linkedin">
 </a>
