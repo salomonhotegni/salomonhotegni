@@ -14,7 +14,11 @@
 
 ## About me
 
-I'm a final-year PhD candidate in Computer Science at Paderborn University (Scientific Machine Learning group), where I also work as a research scientist. My research develops generative and multi-objective ML methods: diffusion models, flow matching, and training procedures that balance accuracy against sparsity or robustness. I release that work as installable Python packages. Outside research, I build applied ML systems end to end, including retrieval-augmented agents, a hybrid recommender and an efficiency study for 3D Gaussian Splatting, with tests, CI and Docker.
+I'm a final-year PhD candidate in Computer Science at Paderborn University (Scientific Machine Learning group), where I also work as a research scientist. My research develops generative and multi-objective ML methods: diffusion models, flow matching, and training procedures that balance accuracy against sparsity or robustness. I release that work as installable Python packages. Outside research, I build applied ML systems end to end including retrieval-augmented agents.
+
+<!--
+, a hybrid recommender and an efficiency study for 3D Gaussian Splatting, with tests, CI and Docker.
+-->
 
 - 📄 First-author papers at **ICLR 2026**, **ICML 2023**, **ICANN 2025** and **IJCNN 2024**
 - 📦 Released on PyPI: [`moospread`](https://pypi.org/project/moospread/) (SPREAD) and [`advermorel`](https://pypi.org/project/advermorel/) (MOREL)
@@ -24,6 +28,7 @@ I'm a final-year PhD candidate in Computer Science at Paderborn University (Scie
 <!--
 - 💼 Based in Dortmund and open to **ML Engineer, Applied Scientist and Research Engineer** roles across Germany
 -->
+<!--
 ## Publications
 
 - **SPREAD: Sampling-based Pareto Front Refinement via Efficient Adaptive Diffusion**<br/>
@@ -36,6 +41,8 @@ I'm a final-year PhD candidate in Computer Science at Paderborn University (Scie
   **S. S. Hotegni**, S. Mahabadi, A. Vakilian · *ICML 2023* · [Paper](https://proceedings.mlr.press/v202/hotegni23a.html)
 - **Lipschitz-Controlled Flow Matching for Robust Image Restoration** *(preprint)*<br/>
   **S. S. Hotegni**, K. Sonntag, P.-C. Bürkner, S. Peitz · *arXiv 2026* · [Paper](https://arxiv.org/abs/2611.13995)
+
+
 
 ## Featured projects
 
